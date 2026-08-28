@@ -1,0 +1,6 @@
+{
+  "name": "EduFlow AI",
+  "description": "AI-powered personalized learning platform featuring Class Weakness Analysis & cohort diagnostic matrix, unlimited Practice Question Generator for any topic and difficulty, Socratic AI tutoring, personalized study plans, adaptive quizzes with Item Response Theory, timed simulated Exam Mode with question distributions and score reports, active recall flashcards, and gamified streak system with Firestore persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
